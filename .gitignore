@@ -1,0 +1,10 @@
+.env
+.env.docker
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+*.pkl
+client_secret*.json
+saved_trips/
+
